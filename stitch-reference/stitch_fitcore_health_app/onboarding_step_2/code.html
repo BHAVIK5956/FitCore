@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitCore Onboarding - Goals</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "inverse-primary": "#a2cfcb",
+                            "on-secondary": "#ffffff",
+                            "outline-variant": "#c0c8c7",
+                            "on-secondary-fixed-variant": "#334d37",
+                            "error-container": "#ffdad6",
+                            "surface-container-high": "#e6e9e8",
+                            "surface": "#f8faf9",
+                            "tertiary-container": "#c8dad9",
+                            "on-tertiary-fixed": "#0e1e1e",
+                            "secondary-container": "#c9e7ca",
+                            "secondary-fixed": "#cceacd",
+                            "surface-bright": "#f8faf9",
+                            "on-secondary-container": "#4e6952",
+                            "surface-tint": "#3b6663",
+                            "primary-container": "#b2dfdb",
+                            "surface-dim": "#d8dada",
+                            "on-primary-fixed": "#00201e",
+                            "on-primary-container": "#396461",
+                            "tertiary-fixed": "#d4e6e5",
+                            "error": "#ba1a1a",
+                            "on-primary-fixed-variant": "#224e4b",
+                            "surface-container-lowest": "#ffffff",
+                            "on-tertiary": "#ffffff",
+                            "on-surface-variant": "#404847",
+                            "surface-container-low": "#f2f4f3",
+                            "inverse-surface": "#2e3131",
+                            "surface-container": "#eceeed",
+                            "on-secondary-fixed": "#07200e",
+                            "on-background": "#191c1c",
+                            "secondary": "#4a654e",
+                            "primary": "#3b6663",
+                            "on-error-container": "#93000a",
+                            "surface-variant": "#e1e3e2",
+                            "surface-container-highest": "#e1e3e2",
+                            "on-error": "#ffffff",
+                            "on-tertiary-container": "#4f605f",
+                            "secondary-fixed-dim": "#b1ceb2",
+                            "primary-fixed": "#beebe7",
+                            "on-primary": "#ffffff",
+                            "inverse-on-surface": "#eff1f0",
+                            "tertiary": "#516161",
+                            "tertiary-fixed-dim": "#b8cac9",
+                            "on-tertiary-fixed-variant": "#3a4a49",
+                            "background": "#f8faf9",
+                            "on-surface": "#191c1c",
+                            "primary-fixed-dim": "#a2cfcb",
+                            "outline": "#717977"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "section-gap": "40px",
+                            "gutter": "16px",
+                            "container-padding": "24px",
+                            "base": "8px"
+                    },
+                    "fontFamily": {
+                            "headline-lg-mobile": ["Inter"],
+                            "title-md": ["Inter"],
+                            "headline-lg": ["Inter"],
+                            "label-sm": ["Inter"],
+                            "display-metrics": ["Inter"],
+                            "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                            "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+                            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                            "display-metrics": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        /* Custom radio button styles for goal selection */
+        .goal-radio:checked + label {
+            background-color: theme('colors.primary-container');
+            border-color: theme('colors.primary');
+            color: theme('colors.on-primary-container');
+        }
+        .goal-radio:checked + label .icon-container {
+            background-color: theme('colors.primary');
+            color: theme('colors.on-primary');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col items-center justify-center font-body-md">
+<!-- Mobile Container (Max 480px width to simulate mobile frame on desktop) -->
+<main class="w-full max-w-[480px] min-h-screen bg-surface flex flex-col relative overflow-hidden shadow-2xl md:rounded-[32px] md:my-8 md:min-h-[850px]">
+<!-- Header (Progress & Back Action) -->
+<header class="flex items-center justify-between p-container-padding z-10">
+<button aria-label="Go back" class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<!-- Progress Dots -->
+<div aria-label="Step 2 of 4" class="flex gap-2 items-center">
+<div aria-hidden="true" class="w-2 h-2 rounded-full bg-primary"></div>
+<div aria-hidden="true" class="w-8 h-2 rounded-full bg-primary"></div>
+<div aria-hidden="true" class="w-2 h-2 rounded-full bg-surface-variant"></div>
+<div aria-hidden="true" class="w-2 h-2 rounded-full bg-surface-variant"></div>
+</div>
+<div class="w-10 h-10"></div> <!-- Placeholder for balance -->
+</header>
+<!-- Content Area -->
+<div class="flex-1 px-container-padding flex flex-col z-10 pb-32">
+<!-- Typography block -->
+<div class="mt-8 mb-section-gap">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Tell us about your goals.</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">We'll use this to tailor your experience and recommendations.</p>
+</div>
+<!-- Goal Selection Form -->
+<form class="flex flex-col gap-4" id="goalsForm">
+<!-- Option 1: Weight Loss -->
+<div class="relative w-full">
+<input class="goal-radio sr-only" id="goal-weight-loss" name="fitness_goal" type="radio" value="weight_loss"/>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-outline-variant bg-surface-container-lowest cursor-pointer transition-all duration-200 hover:bg-surface-container-low shadow-[0_4px_20px_rgba(0,0,0,0.04)]" for="goal-weight-loss">
+<div class="icon-container w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">trending_down</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Weight Loss</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Shed pounds and lean out</p>
+</div>
+</label>
+</div>
+<!-- Option 2: Muscle Gain -->
+<div class="relative w-full">
+<input class="goal-radio sr-only" id="goal-muscle-gain" name="fitness_goal" type="radio" value="muscle_gain"/>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-outline-variant bg-surface-container-lowest cursor-pointer transition-all duration-200 hover:bg-surface-container-low shadow-[0_4px_20px_rgba(0,0,0,0.04)]" for="goal-muscle-gain">
+<div class="icon-container w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Muscle Gain</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Build strength and mass</p>
+</div>
+</label>
+</div>
+<!-- Option 3: General Fitness -->
+<div class="relative w-full">
+<input checked="" class="goal-radio sr-only" id="goal-general-fitness" name="fitness_goal" type="radio" value="general_fitness"/>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-outline-variant bg-surface-container-lowest cursor-pointer transition-all duration-200 hover:bg-surface-container-low shadow-[0_4px_20px_rgba(0,0,0,0.04)]" for="goal-general-fitness">
+<div class="icon-container w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">vital_signs</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">General Fitness</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Improve overall health</p>
+</div>
+</label>
+</div>
+<!-- Option 4: Flexibility & Mobility -->
+<div class="relative w-full">
+<input class="goal-radio sr-only" id="goal-flexibility" name="fitness_goal" type="radio" value="flexibility"/>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-outline-variant bg-surface-container-lowest cursor-pointer transition-all duration-200 hover:bg-surface-container-low shadow-[0_4px_20px_rgba(0,0,0,0.04)]" for="goal-flexibility">
+<div class="icon-container w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Flexibility</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Increase range of motion</p>
+</div>
+</label>
+</div>
+</form>
+</div>
+<!-- Fixed Bottom Action Area -->
+<div class="absolute bottom-0 left-0 w-full p-container-padding pb-[max(24px,env(safe-area-inset-bottom))] bg-gradient-to-t from-surface via-surface/95 to-transparent z-20">
+<button class="w-full h-14 rounded-full bg-primary text-on-primary font-title-md text-title-md shadow-[0_8px_24px_rgba(0,0,0,0.08)] hover:bg-primary/90 transition-colors active:scale-[0.98] flex items-center justify-center">
+                Next
+            </button>
+</div>
+</main>
+<script>
+        // Simple script to handle interaction states if needed
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('goalsForm');
+            const nextBtn = document.querySelector('button.bg-primary');
+            
+            // Example of ensuring valid state
+            nextBtn.addEventListener('click', (e) => {
+                const selected = form.querySelector('input[name="fitness_goal"]:checked');
+                if(!selected) {
+                    e.preventDefault();
+                    // Could add visual shake or error state here
+                }
+            });
+        });
+    </script>
+</body></html>

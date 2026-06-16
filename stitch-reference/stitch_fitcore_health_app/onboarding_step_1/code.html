@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FitCore Onboarding - Step 1</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#a2cfcb",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#c0c8c7",
+                    "on-secondary-fixed-variant": "#334d37",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e6e9e8",
+                    "surface": "#f8faf9",
+                    "tertiary-container": "#c8dad9",
+                    "on-tertiary-fixed": "#0e1e1e",
+                    "secondary-container": "#c9e7ca",
+                    "secondary-fixed": "#cceacd",
+                    "surface-bright": "#f8faf9",
+                    "on-secondary-container": "#4e6952",
+                    "surface-tint": "#3b6663",
+                    "primary-container": "#b2dfdb",
+                    "surface-dim": "#d8dada",
+                    "on-primary-fixed": "#00201e",
+                    "on-primary-container": "#396461",
+                    "tertiary-fixed": "#d4e6e5",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#224e4b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#404847",
+                    "surface-container-low": "#f2f4f3",
+                    "inverse-surface": "#2e3131",
+                    "surface-container": "#eceeed",
+                    "on-secondary-fixed": "#07200e",
+                    "on-background": "#191c1c",
+                    "secondary": "#4a654e",
+                    "primary": "#3b6663",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e1e3e2",
+                    "surface-container-highest": "#e1e3e2",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#4f605f",
+                    "secondary-fixed-dim": "#b1ceb2",
+                    "primary-fixed": "#beebe7",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#eff1f0",
+                    "tertiary": "#516161",
+                    "tertiary-fixed-dim": "#b8cac9",
+                    "on-tertiary-fixed-variant": "#3a4a49",
+                    "background": "#f8faf9",
+                    "on-surface": "#191c1c",
+                    "primary-fixed-dim": "#a2cfcb",
+                    "outline": "#717977"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "40px",
+                    "gutter": "16px",
+                    "container-padding": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "title-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "display-metrics": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "title-md": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "display-metrics": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Gradient Effect -->
+<div class="absolute inset-0 z-0 pointer-events-none opacity-30" style="background: radial-gradient(circle at 50% -20%, var(--tw-colors-primary-container) 0%, transparent 60%);"></div>
+<!-- Main Container -->
+<main class="relative z-10 w-full max-w-[480px] h-[884px] flex flex-col justify-between px-container-padding py-8 bg-surface sm:h-auto sm:min-h-[707px] sm:rounded-3xl sm:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] sm:my-8 overflow-y-auto">
+<div class="flex-1 flex flex-col">
+<!-- Progress Indicator -->
+<div class="flex items-center justify-center space-x-2 mb-12">
+<div class="w-8 h-2 rounded-full bg-primary transition-all duration-300"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant transition-all duration-300"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant transition-all duration-300"></div>
+<div class="w-2 h-2 rounded-full bg-surface-variant transition-all duration-300"></div>
+</div>
+<!-- Header -->
+<div class="mb-10 text-center">
+<div class="w-16 h-16 rounded-2xl bg-secondary-container text-on-secondary-container flex items-center justify-center mx-auto mb-6 shadow-sm">
+<span class="material-symbols-outlined" data-icon="monitor_weight" data-weight="fill" style="font-size: 32px;">monitor_weight</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-4">Welcome to FitCore</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Let's start with your basics to personalize your experience.</p>
+</div>
+<!-- Form Fields -->
+<div class="space-y-6 flex-1">
+<!-- Name Field -->
+<div class="group">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="firstName">First Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant group-focus-within:text-primary transition-colors" data-icon="person">person</span>
+<input class="w-full bg-surface-container-low border border-surface-variant text-on-surface rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-shadow placeholder-outline-variant font-body-md" id="firstName" placeholder="e.g. Jane" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Age Field -->
+<div class="group">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="age">Age</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant group-focus-within:text-primary transition-colors" data-icon="cake">cake</span>
+<input class="w-full bg-surface-container-low border border-surface-variant text-on-surface rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-shadow placeholder-outline-variant font-body-md" id="age" placeholder="25" type="number"/>
+</div>
+</div>
+<!-- Gender Field -->
+<div class="group">
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="gender">Gender</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant group-focus-within:text-primary transition-colors z-10" data-icon="wc">wc</span>
+<select class="w-full bg-surface-container-low border border-surface-variant text-on-surface rounded-xl py-3 pl-12 pr-4 appearance-none focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-shadow font-body-md" id="gender">
+<option disabled="" selected="" value="">Select</option>
+<option value="female">Female</option>
+<option value="male">Male</option>
+<option value="other">Other</option>
+<option value="prefer_not">Prefer not to say</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Fixed Bottom Action -->
+<div class="pt-8 pb-4 sm:pb-0 bg-surface sm:bg-transparent sticky bottom-0 z-20">
+<button class="w-full bg-primary text-on-primary font-title-md text-title-md py-4 rounded-full shadow-[0px_8px_24px_rgba(0,0,0,0.08)] hover:bg-on-primary-container transition-colors active:scale-[0.98] flex justify-center items-center gap-2">
+                Next
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</main>
+</body></html>
